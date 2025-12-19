@@ -1,8 +1,6 @@
 // ----------------------------------------------
 // Variables Style
 // ----------------------------------------------
-
-
 // colors
 $white: #fff !default;
 $gray-100: #f6f9fc !default;
@@ -46,7 +44,6 @@ $light-success: #d2f9f4;
 $light-warning: #fff1cc;
 $light-danger: #ffe4ec;
 $light-indigo: #ebf3fe;
-
 
 // Theme Colorss
 $theme-colors: (
@@ -177,7 +174,6 @@ $badge-padding-y: 5px !default;
 $badge-padding-x: 10px !default;
 $badge-border-radius: 15px;
 
-
 // Table
 $table-cell-padding-y: 16px !default;
 $table-cell-padding-x: 24px !default;
@@ -189,7 +185,6 @@ $table-bg: $white !default;
 $table-color: var(--bs-body-color) !default;
 $table-cell-padding-y-sm: 12px !default;
 $table-cell-padding-x-sm: 12px !default;
-
 
 // Input
 $form-label-color: $gray-600;

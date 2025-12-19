@@ -28,5 +28,11 @@ export default defineConfig({
 		},
 		filenameHash: false,
 	},
-	plugins: [pluginSass()],
+	plugins: [
+		pluginSass({
+			sassLoaderOptions: {
+				api: "legacy",
+			},
+		}),
+	],
 });
