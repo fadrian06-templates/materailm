@@ -2,7 +2,6 @@
 
 require 'vendor/autoload.php';
 
-Flight::view()->extension = '.html';
 Flight::view()->preserveVars = false;
 
 Flight::route('GET /', static function (): void {
