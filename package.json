@@ -5,10 +5,12 @@
     "@rsbuild/plugin-sass": "^1.4.0",
     "@tabler/icons": "^1.112.0",
     "bootstrap": "^5.3.3",
-    "sass": "^1.97.0"
+    "sass": "^1.97.0",
+    "simplebar": "^5.3.6"
   },
   "scripts": {
-    "build": "rsbuild build & cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js* assets/libs/bootstrap/dist/js",
-    "dev": "rsbuild dev"
+    "build": "npm run copy-libs & rsbuild build",
+    "dev": "npm run copy-libs & rsbuild dev",
+    "copy-libs": "cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js* assets/libs/bootstrap/dist/js & cp node_modules/simplebar/dist/simplebar.min.js assets/libs/simplebar/dist"
   }
 }
