@@ -15,7 +15,8 @@ Flight::route('GET /html/*', static function (): void {
     $pageName = str_replace(['.html', '/html/'], '', Flight::request()->url);
   }
 
-  Flight::render("free/pages/$pageName");
+  Flight::render("free/pages/$pageName", [], 'page');
+  Flight::render('free/layout');
 });
 
 Flight::start();
