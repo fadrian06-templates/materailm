@@ -13,7 +13,7 @@
 <body>
   <!--  Body Wrapper -->
   <div
-    class="page-wrapper"
+    class="position-relative"
     id="main-wrapper"
     data-layout="vertical"
     data-navbarbg="skin6"
