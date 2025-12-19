@@ -1,5 +1,6 @@
 {
   "devDependencies": {
+    "@fontsource/inter": "^5.2.8",
     "@rsbuild/core": "^1.6.15",
     "@rsbuild/plugin-sass": "^1.4.0",
     "@tabler/icons": "^1.112.0",
