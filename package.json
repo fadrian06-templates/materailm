@@ -4,10 +4,11 @@
     "@rsbuild/core": "^1.6.15",
     "@rsbuild/plugin-sass": "^1.4.0",
     "@tabler/icons": "^1.112.0",
+    "bootstrap": "^5.3.3",
     "sass": "^1.97.0"
   },
   "scripts": {
-    "build": "rsbuild build",
+    "build": "rsbuild build & cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js* assets/libs/bootstrap/dist/js",
     "dev": "rsbuild dev"
   }
 }
