@@ -19,6 +19,8 @@ Flight::route('GET /html/*', static function (): void {
 
   if (str_starts_with($pageName, 'authentication-')) {
     Flight::render('free/layouts/authentication', [], 'page');
+  } else {
+    Flight::render('free/layouts/dashboard', [], 'page');
   }
 
   Flight::render('free/layouts/base');
