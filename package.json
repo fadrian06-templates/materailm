@@ -6,6 +6,7 @@
     "@tabler/icons": "^1.112.0",
     "apexcharts": "^3.54.1",
     "bootstrap": "^5.3.3",
+    "iconify-icon": "^1.0.8",
     "jquery": "^3.7.1",
     "sass": "^1.97.0",
     "simplebar": "^5.3.6"
@@ -13,6 +14,6 @@
   "scripts": {
     "build": "npm run copy-libs & rsbuild build",
     "dev": "npm run copy-libs & rsbuild dev",
-    "copy-libs": "cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js* assets/libs/bootstrap/dist/js & cp node_modules/simplebar/dist/simplebar.min.js assets/libs/simplebar/dist & cp node_modules/jquery/dist/jquery.min.* assets/libs/jquery/dist & cp node_modules/apexcharts/dist/apexcharts.min.js assets/libs/apexcharts/dist"
+    "copy-libs": "cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js* assets/libs/bootstrap/dist/js & cp node_modules/simplebar/dist/simplebar.min.js assets/libs/simplebar/dist & cp node_modules/jquery/dist/jquery.min.* assets/libs/jquery/dist & cp node_modules/apexcharts/dist/apexcharts.min.js assets/libs/apexcharts/dist & cp node_modules/iconify-icon/dist/iconify-icon.min.js assets/libs/iconify-icon/dist"
   }
 }
