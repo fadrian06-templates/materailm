@@ -142,7 +142,7 @@
               <tr>
                 <td>
                   <div class="d-flex align-items-center product">
-                    <img src="../assets/images/products/s1.jpg" class="img-fluid flex-shrink-0 rounded"
+                    <img src="./assets/images/products/s1.jpg" class="img-fluid flex-shrink-0 rounded"
                       width="60" height="60" />
                     <div class="ms-3 product-title">
                       <h6 class="fs-3 mb-0 text-truncate-2">
@@ -191,7 +191,7 @@
               <tr>
                 <td>
                   <div class="d-flex align-items-center product">
-                    <img src="../assets/images/products/s2.jpg" class="img-fluid flex-shrink-0 rounded"
+                    <img src="./assets/images/products/s2.jpg" class="img-fluid flex-shrink-0 rounded"
                       width="60" height="60" />
                     <div class="ms-3 product-title">
                       <h6 class="fs-3 mb-0 text-truncate-2">
@@ -240,7 +240,7 @@
               <tr>
                 <td>
                   <div class="d-flex align-items-center product">
-                    <img src="../assets/images/products/s3.jpg" class="img-fluid flex-shrink-0 rounded"
+                    <img src="./assets/images/products/s3.jpg" class="img-fluid flex-shrink-0 rounded"
                       width="60" height="60" />
                     <div class="ms-3 product-title">
                       <h6 class="fs-3 mb-0 text-truncate-2">
@@ -289,7 +289,7 @@
               <tr>
                 <td>
                   <div class="d-flex align-items-center product">
-                    <img src="../assets/images/products/s5.jpg" class="img-fluid flex-shrink-0 rounded"
+                    <img src="./assets/images/products/s5.jpg" class="img-fluid flex-shrink-0 rounded"
                       width="60" height="60" />
                     <div class="ms-3 product-title">
                       <h6 class="fs-3 mb-0 text-truncate-2">
@@ -465,12 +465,12 @@
     <div class="card overflow-hidden hover-img">
       <div class="position-relative">
         <a href="javascript:void(0)">
-          <img src="../assets/images/blog/blog-img1.jpg" class="card-img-top" alt="materialM-img">
+          <img src="./assets/images/blog/blog-img1.jpg" class="card-img-top" alt="materialM-img">
         </a>
         <span
           class="badge text-bg-light text-dark fs-2 lh-sm mb-9 me-9 py-1 px-2 fw-semibold position-absolute bottom-0 end-0">2
           min Read</span>
-        <img src="../assets/images/profile/user-3.jpg" alt="materialM-img"
+        <img src="./assets/images/profile/user-3.jpg" alt="materialM-img"
           class="img-fluid rounded-circle position-absolute bottom-0 start-0 mb-n9 ms-9" width="40"
           height="40" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Georgeanna Ramero">
       </div>
@@ -496,12 +496,12 @@
     <div class="card overflow-hidden hover-img">
       <div class="position-relative">
         <a href="javascript:void(0)">
-          <img src="../assets/images/blog/blog-img2.jpg" class="card-img-top" alt="materialM-img">
+          <img src="./assets/images/blog/blog-img2.jpg" class="card-img-top" alt="materialM-img">
         </a>
         <span
           class="badge text-bg-light text-dark fs-2 lh-sm mb-9 me-9 py-1 px-2 fw-semibold position-absolute bottom-0 end-0">2
           min Read</span>
-        <img src="../assets/images/profile/user-2.jpg" alt="materialM-img"
+        <img src="./assets/images/profile/user-2.jpg" alt="materialM-img"
           class="img-fluid rounded-circle position-absolute bottom-0 start-0 mb-n9 ms-9" width="40"
           height="40" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Georgeanna Ramero">
       </div>
@@ -528,12 +528,12 @@
     <div class="card overflow-hidden hover-img">
       <div class="position-relative">
         <a href="javascript:void(0)">
-          <img src="../assets/images/blog/blog-img3.jpg" class="card-img-top" alt="materialM-img">
+          <img src="./assets/images/blog/blog-img3.jpg" class="card-img-top" alt="materialM-img">
         </a>
         <span
           class="badge text-bg-light text-dark fs-2 lh-sm mb-9 me-9 py-1 px-2 fw-semibold position-absolute bottom-0 end-0">2
           min Read</span>
-        <img src="../assets/images/profile/user-3.jpg" alt="materialM-img"
+        <img src="./assets/images/profile/user-3.jpg" alt="materialM-img"
           class="img-fluid rounded-circle position-absolute bottom-0 start-0 mb-n9 ms-9" width="40"
           height="40" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Georgeanna Ramero">
       </div>
@@ -561,5 +561,5 @@
   <p class="mb-0 fs-4">Design and Developed by <a href="https://www.wrappixel.com/" target="_blank"
       class="pe-1 text-primary text-decoration-underline">Wrappixel.com</a></p>
 </div>
-<script src="../assets/libs/apexcharts/dist/apexcharts.min.js"></script>
-<script defer src="../assets/js/dashboard.js"></script>
+<script src="./assets/libs/apexcharts/dist/apexcharts.min.js"></script>
+<script defer src="./assets/js/dashboard.js"></script>

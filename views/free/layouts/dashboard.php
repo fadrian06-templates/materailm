@@ -2,7 +2,7 @@
 <div class="app-topstrip bg-dark py-3 px-4 w-100 d-lg-flex align-items-center justify-content-between">
   <div class="d-none d-sm-flex align-items-center justify-content-center gap-9 mb-3 mb-lg-0">
     <a class="d-flex justify-content-center" href="https://www.wrappixel.com/" target="_blank">
-      <img src="../assets/images/logos/logo-wrappixel.svg" alt="" width="147">
+      <img src="./assets/images/logos/logo-wrappixel.svg" alt="" width="147">
     </a>
 
     <div class="d-none d-xl-flex align-items-center gap-3 border-start border-white border-opacity-25 ps-9">
@@ -41,35 +41,35 @@
               <a target="_blank"
                 href="https://www.wrappixel.com/templates/materialm-admin-dashboard-template/?ref=376#demos"
                 class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/bt-cat-icon.svg" width="20" alt="bootstrap" />
+                <img src="./assets/images/svgs/bt-cat-icon.svg" width="20" alt="bootstrap" />
                 Bootstrap Version
               </a>
               <a target="_blank"
                 href="https://www.wrappixel.com/templates/materialm-material-angular-dashboard-template/?ref=376#demos"
                 class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/angular-cat-icon.svg" width="18" alt="angular" />
+                <img src="./assets/images/svgs/angular-cat-icon.svg" width="18" alt="angular" />
                 Angular Version
               </a>
               <a target="_blank"
                 href="https://www.wrappixel.com/templates/materialm-vuejs-vuetify-admin-template/?ref=376#demos"
                 class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/vue-cat-icon.svg" width="18" alt="vue" />
+                <img src="./assets/images/svgs/vue-cat-icon.svg" width="18" alt="vue" />
                 VueJs Version
               </a>
               <a target="_blank"
                 href="https://www.wrappixel.com/templates/materialm-next-js-tailwind-dashboard-template/?ref=376#demos"
                 class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/next-cat-icon.svg" width="18" alt="next" />
+                <img src="./assets/images/svgs/next-cat-icon.svg" width="18" alt="next" />
                 NextJs Version
               </a>
               <a target="_blank"
                 href="https://www.wrappixel.com/templates/materialm-next-js-tailwind-dashboard-template/?ref=376#demos"
                 class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/tailwindcss.svg" width="18" alt="tailwind" />
+                <img src="./assets/images/svgs/tailwindcss.svg" width="18" alt="tailwind" />
                 Tailwind Version
               </a>
               <a target="_blank" href="https://www.wrappixel.com/templates/materialm-vuetify-nuxt-js-admin-template/?ref=376#demos" class="dropdown-item rounded fw-normal d-flex align-items-center gap-6">
-                <img src="../assets/images/svgs/nuxt-cat-icon.svg" width="18" alt="tailwind">
+                <img src="./assets/images/svgs/nuxt-cat-icon.svg" width="18" alt="tailwind">
                 NuxtJs Version
               </a>
             </div>
@@ -99,7 +99,7 @@
   <div>
     <div class="brand-logo d-flex align-items-center justify-content-between">
       <a href="./index.html" class="text-nowrap logo-img">
-        <img src="../assets/images/logos/logo.svg" alt="" />
+        <img src="./assets/images/logos/logo.svg" alt="" />
       </a>
       <div class="close-btn d-xl-none d-block sidebartoggler cursor-pointer" id="sidebarCollapse">
         <i class="ti ti-x fs-8"></i>
@@ -113,7 +113,7 @@
           <span class="hide-menu">Home</span>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./index.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html" aria-expanded="false">
             <iconify-icon icon="solar:atom-line-duotone"></iconify-icon>
             <span class="hide-menu">Dashboard</span>
           </a>
@@ -263,31 +263,31 @@
           <span class="hide-menu">UI</span>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./ui-buttons.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/ui-buttons" aria-expanded="false">
             <iconify-icon icon="solar:layers-minimalistic-bold-duotone"></iconify-icon>
             <span class="hide-menu">Buttons</span>
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./ui-alerts.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/ui-alerts" aria-expanded="false">
             <iconify-icon icon="solar:danger-circle-line-duotone"></iconify-icon>
             <span class="hide-menu">Alerts</span>
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./ui-card.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/ui-card" aria-expanded="false">
             <iconify-icon icon="solar:bookmark-square-minimalistic-line-duotone"></iconify-icon>
             <span class="hide-menu">Card</span>
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./ui-forms.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/ui-forms" aria-expanded="false">
             <iconify-icon icon="solar:file-text-line-duotone"></iconify-icon>
             <span class="hide-menu">Forms</span>
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./ui-typography.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/ui-typography" aria-expanded="false">
             <iconify-icon icon="solar:text-field-focus-line-duotone"></iconify-icon>
             <span class="hide-menu">Typography</span>
           </a>
@@ -1745,13 +1745,13 @@
           <span class="hide-menu">Auth</span>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./authentication-login.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/authentication-login" aria-expanded="false">
             <iconify-icon icon="solar:login-3-line-duotone"></iconify-icon>
             <span class="hide-menu">Login</span>
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./authentication-register.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/authentication-register" aria-expanded="false">
             <iconify-icon icon="solar:user-plus-rounded-line-duotone"></iconify-icon>
             <span class="hide-menu">Register</span>
           </a>
@@ -1901,7 +1901,7 @@
           </a>
         </li>
         <li class="sidebar-item">
-          <a class="sidebar-link" href="./sample-page.html" aria-expanded="false">
+          <a class="sidebar-link" href="./html/sample-page" aria-expanded="false">
             <iconify-icon icon="solar:planet-3-line-duotone"></iconify-icon>
             <span class="hide-menu">Sample Page</span>
           </a>
@@ -1915,7 +1915,7 @@
             class="btn btn-secondary fs-2 fw-semibold lh-sm">Check</a>
         </div>
         <div class="unlimited-access-img">
-          <img src="../assets/images/backgrounds/rupee.png" alt="" class="img-fluid">
+          <img src="./assets/images/backgrounds/rupee.png" alt="" class="img-fluid">
         </div>
       </div>
     </nav>
@@ -1960,7 +1960,7 @@
           <li class="nav-item dropdown">
             <a class="nav-link " href="javascript:void(0)" id="drop2" data-bs-toggle="dropdown"
               aria-expanded="false">
-              <img src="../assets/images/profile/user-1.jpg" alt="" width="35" height="35" class="rounded-circle">
+              <img src="./assets/images/profile/user-1.jpg" alt="" width="35" height="35" class="rounded-circle">
             </a>
             <div class="dropdown-menu dropdown-menu-end dropdown-menu-animate-up" aria-labelledby="drop2">
               <div class="message-body">
@@ -1976,7 +1976,7 @@
                   <i class="ti ti-list-check fs-6"></i>
                   <p class="mb-0 fs-3">My Task</p>
                 </a>
-                <a href="./authentication-login.html" class="btn btn-outline-primary mx-3 mt-2 d-block">Logout</a>
+                <a href="./html/authentication-login" class="btn btn-outline-primary mx-3 mt-2 d-block">Logout</a>
               </div>
             </div>
           </li>
@@ -1993,10 +1993,6 @@
   </div>
 </div>
 
-<script src="../assets/libs/jquery/dist/jquery.min.js"></script>
-<script src="../assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/js/sidebarmenu.js"></script>
-<script src="../assets/js/app.min.js"></script>
-<script src="../assets/libs/simplebar/dist/simplebar.js"></script>
-<!-- solar icons -->
-<script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+<script defer src="./assets/js/sidebarmenu.js"></script>
+<script defer src="./assets/js/app.min.js"></script>
+<script src="./assets/libs/simplebar/dist/simplebar.js"></script>
