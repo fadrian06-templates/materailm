@@ -1988,7 +1988,7 @@
 
   <div class="body-wrapper-inner">
     <div class="container-fluid">
-      <?= $page ?>
+      <?= $page ?? '' ?>
     </div>
   </div>
 </div>

@@ -9,7 +9,7 @@
             </a>
             <p class="text-center">Your Social Campaigns</p>
             <form>
-              <?= $page ?>
+              <?= $page ?? '' ?>
             </form>
           </div>
         </div>
