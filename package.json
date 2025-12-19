@@ -1,9 +1,12 @@
 {
   "devDependencies": {
+    "@rsbuild/core": "^1.6.15",
+    "@rsbuild/plugin-sass": "^1.4.0",
+    "@tabler/icons": "^1.112.0",
     "sass": "^1.97.0"
   },
   "scripts": {
-    "build": "sass assets/scss/styles.scss assets/css/styles.css",
-    "dev": "sass --watch assets/scss/styles.scss assets/css/styles.css"
+    "build": "rsbuild build",
+    "dev": "rsbuild dev"
   }
 }
