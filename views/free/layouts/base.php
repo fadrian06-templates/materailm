@@ -10,15 +10,12 @@
   <link rel="stylesheet" href="./assets/css/styles.css" />
 </head>
 
-<body>
-  <!--  Body Wrapper -->
-  <div
-    id="main-wrapper"
-    data-layout="vertical"
-    data-sidebar-position="fixed"
-    data-header-position="fixed">
-    <?= $page ?? '' ?>
-  </div>
+<body
+  id="main-wrapper"
+  data-layout="vertical"
+  data-sidebar-position="fixed"
+  data-header-position="fixed">
+  <?= $page ?? '' ?>
 
   <script src="./assets/libs/jquery/dist/jquery.min.js"></script>
   <script src="./assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
