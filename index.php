@@ -11,7 +11,7 @@ Flight::route('GET /', static function (): void {
 Flight::route('GET /html/*', static function (): void {
   $pageName = 'index';
 
-  if (Flight::request()->url !== '/html/') {
+  if (!in_array(Flight::request()->url, ['/html/', '/html'])) {
     $pageName = str_replace(['.html', '/html/'], '', Flight::request()->url);
   }
 
